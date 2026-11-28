@@ -1,0 +1,70 @@
+{
+  "name": "hypr-trading-bot",
+  "productName": "Hypr Trading Bot",
+  "version": "0.1.0",
+  "description": "Free rule-based Hyperliquid trading bot for Mac and Windows by Hypr Markets",
+  "author": "Hypr Markets",
+  "license": "MIT",
+  "private": true,
+  "main": "dist/main.cjs",
+  "repository": "hypr-markets/hypr-trading-bot",
+  "homepage": "https://app.hypr.markets/tools/hyperliquid-trading-bot",
+  "build": {
+    "appId": "markets.hypr.trading-bot",
+    "productName": "Hypr Trading Bot",
+    "electronVersion": "38.2.2",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "package.json"
+    ],
+    "artifactName": "Hypr-Trading-Bot-${os}-${arch}.${ext}",
+    "mac": {
+      "category": "public.app-category.finance",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "universal"
+          ]
+        }
+      ],
+      "identity": null
+    },
+    "dmg": {
+      "artifactName": "Hypr-Trading-Bot-mac.${ext}"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "artifactName": "Hypr-Trading-Bot-windows-setup.${ext}",
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Finance",
+      "artifactName": "Hypr-Trading-Bot-linux.${ext}"
+    },
+    "publish": {
+      "provider": "github",
+      "owner": "hypr-markets",
+      "repo": "hypr-trading-bot",
+      "releaseType": "release"
+    }
+  }
+}
