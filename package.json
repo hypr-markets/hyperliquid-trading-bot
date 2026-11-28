@@ -1,7 +1,7 @@
 {
-  "name": "hypr-trading-bot",
+  "name": "hyperliquid-trading-bot",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Free rule-based Hyperliquid trading bot for Mac and Windows by Hypr Markets",
   "license": "MIT",
   "type": "module",

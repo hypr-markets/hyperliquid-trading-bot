@@ -1,13 +1,13 @@
 {
   "name": "hypr-trading-bot",
   "productName": "Hypr Trading Bot",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Free rule-based Hyperliquid trading bot for Mac and Windows by Hypr Markets",
   "author": "Hypr Markets",
   "license": "MIT",
   "private": true,
   "main": "dist/main.cjs",
-  "repository": "hypr-markets/hypr-trading-bot",
+  "repository": "hypr-markets/hyperliquid-trading-bot",
   "homepage": "https://app.hypr.markets/tools/hyperliquid-trading-bot",
   "build": {
     "appId": "markets.hypr.trading-bot",
@@ -63,7 +63,7 @@
     "publish": {
       "provider": "github",
       "owner": "hypr-markets",
-      "repo": "hypr-trading-bot",
+      "repo": "hyperliquid-trading-bot",
       "releaseType": "release"
     }
   }
